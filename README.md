@@ -29,7 +29,7 @@ A full-stack agentic RAG (Retrieval-Augmented Generation) application that allow
 
 - Node.js (v18 or higher)
 - npm or yarn
-- Pinecone account with index created
+- Qdrant account with index created
 - Gemini API key
 - LangSmith account (optional, for observability)
 
