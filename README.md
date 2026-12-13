@@ -113,7 +113,7 @@ agentic-personal-assistant/
 2. Server receives file and extracts text using PDFLoader
 3. Text is split into chunks (1000 chars with 200 overlap)
 4. Chunks are converted to embeddings using Pinecone's model
-5. Embeddings are stored in Pinecone vector database
+5. Embeddings are stored in Qdrant vector database
 
 ### Chat Flow
 1. User sends a message
@@ -131,7 +131,7 @@ agentic-personal-assistant/
 - Tool calling for knowledge base search
 
 ### Search Tool (`server/tools.js`)
-- Pinecone vector store integration
+- Qdrant vector store integration
 - Similarity search with top-k results
 - Lazy initialization for environment variables
 
@@ -158,7 +158,7 @@ agentic-personal-assistant/
    - Check all required API keys are set
 
 3. **Pinecone API Errors**
-   - Verify Pinecone index exists
+   - Verify Qdrant index exists
    - Check API key permissions
    - Ensure embedding model matches ingestion/retrieval
 
@@ -171,7 +171,7 @@ agentic-personal-assistant/
 - **Backend**: Node.js, Express.js, Multer
 - **Frontend**: React, Vite
 - **AI/ML**: LangChain, Google Gemini
-- **Vector DB**: Pinecone
+- **Vector DB**: Qdrant
 - **Observability**: LangSmith
 - **Development**: Concurrently, ESLint
 
