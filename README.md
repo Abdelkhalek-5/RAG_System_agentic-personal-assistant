@@ -16,7 +16,7 @@ A full-stack agentic RAG (Retrieval-Augmented Generation) application that allow
 - **Server**: Express.js API server with CORS and file upload support
 - **Agent**: LangChain agent with Google Gemini
 - **Vector Database**: Qdrant for document storage and similarity search
-- **Embeddings**: Pinecone-hosted `llama-text-embed-v2` model
+- **Embeddings**: hosted `llama-text-embed-v2` model
 - **Observability**: LangSmith for tracing and monitoring
 
 ### Frontend (React/Vite)
@@ -56,9 +56,10 @@ A full-stack agentic RAG (Retrieval-Augmented Generation) application that allow
    # LLM (Gemini)
    GEMINI_API_KEY=your_gemini_api_key
    
-   # Vector DB (Pinecone)
-   PINECONE_API_KEY=your_pinecone_api_key
-   PINECONE_INDEX=your_pinecone_index_name
+  # Vector DB (Qdrant)
+QDRANT_URL=http://localhost:6333
+QDRANT_API_KEY=
+QDRANT_COLLECTION=egentic
    
    # LangSmith tracing
    LANGSMITH_TRACING=true
