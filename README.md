@@ -15,7 +15,7 @@ A full-stack agentic RAG (Retrieval-Augmented Generation) application that allow
 ### Backend (Node.js/Express)
 - **Server**: Express.js API server with CORS and file upload support
 - **Agent**: LangChain agent with Google Gemini
-- **Vector Database**: Pinecone for document storage and similarity search
+- **Vector Database**: Qdrant for document storage and similarity search
 - **Embeddings**: Pinecone-hosted `llama-text-embed-v2` model
 - **Observability**: LangSmith for tracing and monitoring
 
